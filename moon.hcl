@@ -49,7 +49,7 @@ platform "linux" "arm64" {
 version "2.2.0" "2.2.1" "2.2.2" "2.2.3" "2.2.4" "2.2.5" "2.2.6" "2.3.0" "2.3.1" "2.3.2"
         "2.3.3" "2.3.4" "2.3.5" "2.4.1" "2.4.2" "2.4.3" "2.4.4" "2.4.5" "2.4.6" "2.5.0" "2.5.1"
         "2.5.2" "2.5.3" "2.5.4" "2.5.5" "2.5.6" "2.6.0" "2.6.1" "2.6.2" "2.6.3" "2.6.4" "2.6.5"
-        "2.6.6" "2.6.8" {
+        "2.6.6" "2.6.8" "2.6.9" {
   auto-version {
     github-release = "moonrepo/moon"
   }
@@ -192,4 +192,8 @@ sha256sums = {
   "https://github.com/moonrepo/moon/releases/download/v2.6.8/moon_cli-aarch64-unknown-linux-gnu.tar.xz": "66f69f5d4afc83ed9c19605ea55d920c33847ce816ac186b92c71a73c62a37af",
   "https://github.com/moonrepo/moon/releases/download/v2.6.8/moon_cli-x86_64-unknown-linux-gnu.tar.xz": "230bbcf12204f8e265e9fba57abe3e292823fc294c338c81a76b87fd837144e9",
   "https://github.com/moonrepo/moon/releases/download/v2.6.8/moon_cli-aarch64-apple-darwin.tar.xz": "a0d48a17049c6f0be5d74f5613fae4d4bf6b19140b7b79b401ffdd6e56612573",
+  "https://github.com/moonrepo/moon/releases/download/v2.6.9/moon_cli-aarch64-apple-darwin.tar.xz": "345a02975754c378c1cde9583e3a4393dbe428e16bdd0cd088a5d56fdd973f8d",
+  "https://github.com/moonrepo/moon/releases/download/v2.6.9/moon_cli-aarch64-unknown-linux-gnu.tar.xz": "c5fc385baf28d41fdee5a15d03200c76ee5d07c916644f69404f4e8827833544",
+  "https://github.com/moonrepo/moon/releases/download/v2.6.9/moon_cli-x86_64-unknown-linux-gnu.tar.xz": "fbaf9450b5863ef1d2bee01c2a8bd9c462eb9c41beae45ef259048853d50e2af",
+  "https://github.com/moonrepo/moon/releases/download/v2.6.9/moon_cli-x86_64-apple-darwin.tar.xz": "b9ad142c53f79a55480c6aff6238ef92a6f4494e391df56651cedf255b1f493d",
 }
