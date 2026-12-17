@@ -18,7 +18,7 @@ on "unpack" {
 }
 
 version "0.82.0" "0.83.0" "0.83.1" "0.83.2" "0.83.3" "0.84.0" "0.84.1" "0.85.0"
-        "0.86.0" "0.86.1" "0.87.0" "0.88.0" "0.89.0" "0.90.0" "0.91.0" "0.92.0" {
+        "0.86.0" "0.86.1" "0.87.0" "0.88.0" "0.89.0" "0.90.0" "0.91.0" "0.92.0" "0.93.0" {
   auto-version {
     json {
       url = "https://registry.npmjs.org/@devcontainers/cli"
@@ -44,4 +44,5 @@ sha256sums = {
   "https://registry.npmjs.org/@devcontainers/cli/-/cli-0.90.0.tgz": "b3d40fec9d274a303a29ea91a24852887cf287701bc8d340bfc1cf970542495a",
   "https://registry.npmjs.org/@devcontainers/cli/-/cli-0.91.0.tgz": "d83e2291a799818ea8abfba634f0bb699f05a8df21376feefb07bb631844f41f",
   "https://registry.npmjs.org/@devcontainers/cli/-/cli-0.92.0.tgz": "377d0455fd852e5b0055a27ea7e0067c9ca3dac726e0e36506cd5a69d54998fb",
+  "https://registry.npmjs.org/@devcontainers/cli/-/cli-0.93.0.tgz": "96000b6035ba7052213827f7ee0cefa30fb29531f7485384dfe7b1da3d5556d9",
 }
