@@ -22,7 +22,7 @@ platform "linux" "arm64" {
 version "1.10.3" "1.11.0" "1.12.0" "1.13.0" "1.13.1" "1.14.0" "1.14.1" "1.14.2"
         "1.15.0" "1.16.0" "1.17.0" "1.17.1" "1.18.0" "1.18.1" "1.18.2" "1.19.0" "1.20.1"
         "1.21.1" "1.22.1" "1.23.0" "1.24.0" "1.24.1" "1.24.2" "1.25.0" "1.25.1" "1.26.0"
-        "1.27.0" "1.28.0" {
+        "1.27.0" "1.28.0" "1.28.1" {
   auto-version {
     github-release = "starship/starship"
   }
@@ -141,4 +141,8 @@ sha256sums = {
   "https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-apple-darwin.tar.gz": "bd4eca9c15938f848002e8c87b33d5a6eb15d4126e20049482bbd1186623a55c",
   "https://github.com/starship/starship/releases/download/v1.28.0/starship-aarch64-unknown-linux-musl.tar.gz": "d29296faadd11db877086492dca0a3e8bb042ddaf9c3501323102a35ea20a499",
   "https://github.com/starship/starship/releases/download/v1.28.0/starship-aarch64-apple-darwin.tar.gz": "216b41285a4e07ba8029ecc3e084f7c695186c274f4ae157d8787de25d93498e",
+  "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-apple-darwin.tar.gz": "d889ede64e6adfc030c3c096ba876f36ac2f9ccbf65e77a97541720ebb300f7e",
+  "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-linux-musl.tar.gz": "e37c84a07c3ed34da273934c2474380ddac1f1c67a6593051e8a938b04e3e168",
+  "https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-apple-darwin.tar.gz": "96fa6d873e164a4a426bdf4189858c6b8ccf7d29375ca2f5b2e6f8082509c8e5",
+  "https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-unknown-linux-musl.tar.gz": "d75976c3c9dc52da148657e7615ac04f7aa93ae0c87e5c67cd938e252812bdb4",
 }
