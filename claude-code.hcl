@@ -72,7 +72,8 @@ version "2.1.110" "2.1.111" "2.1.112" "2.1.113" "2.1.114" "2.1.116" "2.1.117"
         "2.1.310" "2.1.311" "2.1.312" "2.1.314" "2.1.316" "2.1.317" "2.1.318" "2.1.319"
         "2.1.322" "2.1.323" "2.1.325" "2.1.326" "2.1.327" "2.1.328" "2.1.329" "2.1.330"
         "2.1.331" "2.1.332" "2.1.333" "2.1.334" "2.1.335" "2.1.336" "2.1.337" "2.1.341"
-        "2.1.346" "2.1.347" "2.1.348" "2.1.351" "2.1.352" "2.1.353" "2.1.354" "2.1.356" {
+        "2.1.346" "2.1.347" "2.1.348" "2.1.351" "2.1.352" "2.1.353" "2.1.354" "2.1.356"
+        "2.1.357" {
   auto-version {
     json {
       url = "https://registry.npmjs.org/@anthropic-ai/claude-code"
@@ -750,4 +751,8 @@ sha256sums = {
   "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/2.1.356/linux-arm64/claude": "2efbdee23bb8df854289dd31c3a52cb898038fc076142d737e514508b56842b2",
   "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/2.1.356/darwin-x64/claude": "7ea2cced258ba38229d4dc640c134ab3b3b31e93bb848445cc8509f7544873a6",
   "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/2.1.356/linux-x64/claude": "556830751c7013615cc6a1effdffc6fa8b6f7e851ac618426c58cc319fff68bc",
+  "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/2.1.357/linux-x64/claude": "13a0a73b1ffac5dd027d6ae91715fe2d23f5c64d6a48ddf70b7012f9ece5dc62",
+  "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/2.1.357/linux-arm64/claude": "24c6673a7169401174a57bda888e38ed27fa0d8823b6214db9c90d907b285754",
+  "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/2.1.357/darwin-arm64/claude": "c48f67bce7a56f3ee13922cb03cc0e5eaf5ced60bd23b4b367d9c77e6dc9d091",
+  "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/2.1.357/darwin-x64/claude": "e391db5626b40e5423be5dbf42ab45edcb13b23557098286a8226768111917a9",
 }
