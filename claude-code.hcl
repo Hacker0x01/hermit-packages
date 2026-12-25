@@ -73,7 +73,7 @@ version "2.1.110" "2.1.111" "2.1.112" "2.1.113" "2.1.114" "2.1.116" "2.1.117"
         "2.1.322" "2.1.323" "2.1.325" "2.1.326" "2.1.327" "2.1.328" "2.1.329" "2.1.330"
         "2.1.331" "2.1.332" "2.1.333" "2.1.334" "2.1.335" "2.1.336" "2.1.337" "2.1.341"
         "2.1.346" "2.1.347" "2.1.348" "2.1.351" "2.1.352" "2.1.353" "2.1.354" "2.1.356"
-        "2.1.357" {
+        "2.1.357" "2.1.358" {
   auto-version {
     json {
       url = "https://registry.npmjs.org/@anthropic-ai/claude-code"
@@ -755,4 +755,8 @@ sha256sums = {
   "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/2.1.357/linux-arm64/claude": "24c6673a7169401174a57bda888e38ed27fa0d8823b6214db9c90d907b285754",
   "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/2.1.357/darwin-arm64/claude": "c48f67bce7a56f3ee13922cb03cc0e5eaf5ced60bd23b4b367d9c77e6dc9d091",
   "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/2.1.357/darwin-x64/claude": "e391db5626b40e5423be5dbf42ab45edcb13b23557098286a8226768111917a9",
+  "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/2.1.358/darwin-x64/claude": "eecc86ad5372e942031159798bd6a37d2652a57fc750fabde95469ee72310870",
+  "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/2.1.358/linux-x64/claude": "b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5",
+  "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/2.1.358/darwin-arm64/claude": "82c0947e258f28cc8531d6d37fb367f06f2731c9bc06368a54038250c34b8d89",
+  "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/2.1.358/linux-arm64/claude": "8e28298e689f84b8fbe66f09ecf9acade601a50383a2bf4631bb33dd1c21c401",
 }
